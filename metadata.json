@@ -1,0 +1,5 @@
+{
+  "name": "Serenity AI Meditation",
+  "description": "A personalized guided meditation app using Gemini to generate custom scripts, ambient imagery, and soothing voiceovers.",
+  "requestFramePermissions": []
+}
